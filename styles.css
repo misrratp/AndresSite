@@ -1393,3 +1393,123 @@ p, a, h1, h2, h3, label, span { overflow-wrap:break-word; }
  .partners-note{font-size:9px}
 }
 @media(max-width:390px){.partner-wall{gap:6px}.partner-logo{min-height:105px}.partner-logo small{font-size:5.5px}}
+
+
+/* V28 — refinamiento final de experiencia móvil */
+@media (max-width:760px) {
+  /* Evita que los títulos de sección queden debajo del encabezado fijo */
+  html { scroll-padding-top:82px; }
+  main section[id] { scroll-margin-top:82px; }
+  .site-header { padding-top:env(safe-area-inset-top); }
+  .site-header .menu-toggle { min-width:44px; min-height:44px; }
+  .site-header .main-nav {
+    max-height:calc(100svh - 82px - env(safe-area-inset-top));
+    overflow-y:auto;
+    overscroll-behavior:contain;
+    -webkit-overflow-scrolling:touch;
+  }
+
+  /* Contacto: proporciones y lectura más cómodas */
+  .find-us { padding:68px 5% 72px; }
+  .find-us-heading { margin-bottom:28px; }
+  .find-us-heading h2 {
+    max-width:100%;
+    font-size:clamp(39px,9.4vw,52px);
+    line-height:1.04;
+    letter-spacing:-1.8px;
+    overflow-wrap:normal;
+    word-break:normal;
+  }
+  .find-us-heading>p { max-width:100%; line-height:1.75; }
+  .find-us-grid { gap:20px; }
+  .find-us-details { align-items:stretch; }
+  .find-card {
+    min-width:0;
+    min-height:178px;
+    padding:18px 16px;
+    border-radius:10px;
+  }
+  .find-card strong { font-size:15px; line-height:1.35; }
+  .find-card>span:not(.find-icon):not(.find-label) {
+    font-size:11px;
+    line-height:1.65;
+    overflow-wrap:anywhere;
+  }
+  .find-label { font-size:8px; letter-spacing:1.45px; }
+  .find-icon {
+    width:34px;
+    height:34px;
+    font-family:Arial,sans-serif;
+    font-variant-emoji:text;
+    font-size:19px;
+    line-height:1;
+  }
+  .whatsapp-icon { font-size:25px; }
+  .find-link {
+    font-size:11px;
+    padding-top:14px;
+  }
+  .social-row { gap:14px; }
+  .find-map {
+    width:100%;
+    min-width:0;
+    min-height:330px;
+    border-radius:9px;
+    overflow:hidden;
+  }
+  .find-map iframe { width:100%; min-width:0; }
+  .map-caption { max-width:calc(100% - 20px); }
+  .map-caption small { line-height:1.4; }
+  .contact { padding:52px 4% 60px; }
+  .contact-panel {
+    width:100%;
+    min-width:0;
+    padding:clamp(22px,5vw,32px);
+    gap:24px;
+    border-radius:10px;
+  }
+  .contact-copy { min-width:0; }
+  .contact-copy h2 {
+    max-width:100%;
+    font-size:clamp(37px,9.5vw,48px);
+    line-height:1.04;
+    letter-spacing:-1.8px;
+    overflow-wrap:normal;
+    word-break:normal;
+  }
+  .contact-copy>p { font-size:13px; line-height:1.7; }
+  .contact-panel form {
+    width:100%;
+    min-width:0;
+    padding:17px;
+    border-radius:9px;
+  }
+  .contact-panel input,
+  .contact-panel select,
+  .contact-panel textarea {
+    width:100%;
+    min-width:0;
+    max-width:100%;
+    font-size:16px;
+  }
+  .contact-panel textarea { min-height:145px; }
+  .send-button { width:100%; min-height:54px; }
+  .footer { padding-bottom:calc(28px + env(safe-area-inset-bottom)); }
+  .footer-top nav { row-gap:14px; }
+  .footer-bottom { line-height:1.7; }
+}
+@media (max-width:430px) {
+  /* En teléfonos angostos, las tarjetas dejan de competir por el ancho */
+  .find-us-details { grid-template-columns:minmax(0,1fr); gap:11px; }
+  .find-card { min-height:142px; padding:17px; }
+  .find-card strong { font-size:16px; }
+  .find-card>span:not(.find-icon):not(.find-label) { font-size:12px; }
+  .hours-card strong { font-size:14px; }
+  .find-map { min-height:300px; }
+  .map-caption { padding:10px 12px; }
+  .map-caption b { font-size:12px; }
+  .map-caption small { font-size:10px; }
+  .contact-panel { padding:21px 15px; }
+  .contact-panel form { padding:15px 12px; }
+  .footer-top nav { display:flex; flex-wrap:wrap; }
+}

@@ -144,3 +144,10 @@ Los tres espacios de aliados son marcadores provisionales, no representan empres
 
 VERSIÓN V27 — COMPOSICIÓN ORIGINAL DE ALIADOS
 Se recuperó el diseño editorial de la sección mostrado por el usuario: encabezado con título grande a la izquierda, descripción a la derecha, tarjetas blancas de logotipo en una fila y nota aclaratoria inferior. Se redujo la cuadrícula a tres espacios de muestra y se conservó una distribución horizontal de tres tarjetas también en móvil.
+
+
+VERSIÓN V28 — PULIDO FINAL MÓVIL
+Se mejoró la navegación a secciones con encabezado fijo, el área táctil del botón de menú, el desplazamiento del menú y la presentación de contacto en móviles.
+En teléfonos de hasta 430 px, las tarjetas de dirección, teléfono, WhatsApp y horario se presentan en una sola columna para evitar textos apretados. En móviles más anchos conservan dos columnas.
+Se ajustaron mapa, formulario, campos, pie de página y áreas seguras de iPhone.
+Nota: el distintivo "Powered by Netlify" observado en las capturas no está incluido en los archivos HTML/CSS/JS del sitio. Parece ser una superposición de la plataforma o del entorno de publicación; debe revisarse desde la configuración de Netlify/publicación, no ocultarse con CSS del sitio.
