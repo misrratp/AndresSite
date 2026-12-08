@@ -135,3 +135,12 @@ ANTES DE PUBLICAR:
 5. Revisar el aviso de privacidad con los datos reales del responsable y los medios de contacto.
 6. Probar el formulario después de configurar el correo; verificar que el mensaje llegue y que el visitante reciba confirmación.
 7. Revisar el sitio en un celular real y en escritorio antes de publicarlo.
+
+
+VERSIÓN V26 — RESTAURACIÓN DE ALIADOS
+Se restauró la sección institucional "Aliados" y su enlace en la navegación, manteniendo intacta la sección "Empresas".
+Los tres espacios de aliados son marcadores provisionales, no representan empresas reales ni relaciones comerciales confirmadas. Sustituirlos por nombres y logotipos autorizados cuando se confirmen los aliados reales, o eliminar los espacios que no se utilicen.
+
+
+VERSIÓN V27 — COMPOSICIÓN ORIGINAL DE ALIADOS
+Se recuperó el diseño editorial de la sección mostrado por el usuario: encabezado con título grande a la izquierda, descripción a la derecha, tarjetas blancas de logotipo en una fila y nota aclaratoria inferior. Se redujo la cuadrícula a tres espacios de muestra y se conservó una distribución horizontal de tres tarjetas también en móvil.
